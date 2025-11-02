@@ -1,0 +1,8 @@
+package ExceptionHandling;
+
+public class Demo {
+
+    public static void main(String[] args) {
+        Basic.divide(4,0);
+    }
+}
